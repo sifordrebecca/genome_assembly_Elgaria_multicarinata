@@ -184,7 +184,7 @@ Elgaria_multicarinata/
 │   └── Elgaria_dovetail_R2.fastq.gz
 ├── qc/
 │   ├── readme_qc.txt
-|   ├── fastqc/
+│   ├── fastqc/
 │   ├── multiqc/
 │   │   └── Elgaria_multicarinata_multiqc.html
 │   ├── seqkit/
@@ -192,14 +192,29 @@ Elgaria_multicarinata/
 │   └── jellyfish/
 │       └── Elgaria_k21.histo
 ├── assembly/
-│   └── hifiasm/
 │       ├── hifiasm.sh
 │       ├── Elgaria_11-03-26.asm.hic.hap1.p_ctg.gfa
 │       ├── Elgaria_11-03-26.asm.hic.hap2.p_ctg.gfa
 │       ├── Elgaria_11-03-26.asm.hic.hap1.p_ctg.fa
 │       └── Elgaria_11-03-26.asm.hic.hap2.p_ctg.fa
+├── scaffolding/
+│   └── hic_mapping/
+│       ├── map_hic_bwamem3.sh
+│       ├── hap1/
+│       │   ├── index/
+│       │   ├── hap1.bwa-mem3.hic.bam
+│       │   ├── hap1.flagstat.txt
+│       │   └── hap1.markdup_stats.txt
+│       └── hap2/
+│           ├── index/
+│           ├── hap2.bwa-mem3.hic.bam
+│           ├── hap2.flagstat.txt
+│           └── hap2.markdup_stats.txt
 └── readme.txt
 ```
+
+
+
 ---
 
 ## Data summary
