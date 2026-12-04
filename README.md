@@ -216,7 +216,7 @@ Elgaria_multicarinata/
 
 - Perform QC of the PacBio HiFi data - completed
 - Perform long-read genome assembly - completed 
-- Evaluate assembly quality
-- Use the combined Dovetail/Omni-C reads for scaffolding
+- Evaluate assembly quality - completed 
+- Use the combined Dovetail/Omni-C reads for scaffolding - in progress
 - Evaluate the scaffolded assembly
 - Document software, parameters, and outputs for each stage
